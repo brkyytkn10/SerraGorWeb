@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Uygulama rehberi | Diet on the World</title>
+<meta name="description" content="Diet on the World uygulaması adım adım: giriş, öğünler, diyet listeleri, ölçümler ve profil.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://www.dytserragor.com/uygulama/rehber/">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,600;1,500&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root { --sage: #24594f; --sage2: #e3f0ea; --ink: #11201b; --mut: #5f6f69; --line: #e1e9e4; --bg: #f1f5f2; --coral: #d1543a; --butter: #f4e6bf; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.65 Poppins, system-ui, sans-serif; }
+  header { background: var(--sage); color: #fff; padding: 20px 16px 24px; }
+  .in { max-width: 860px; margin: 0 auto; }
+  .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: #fff; }
+  .brand img { width: 48px; height: 48px; border-radius: 12px; background: #fff; padding: 3px; }
+  .brand b { display: block; font-size: 17px; } .brand small { opacity: .8; font-size: 13px; }
+  nav { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 18px; }
+  nav a { color: #fff; text-decoration: none; font-size: 14px; padding: 7px 12px; border-radius: 999px; background: rgba(255,255,255,.12); }
+  nav a[aria-current] { background: #fff; color: var(--sage); font-weight: 600; }
+  main { padding: 28px 16px 56px; }
+  h1 { font-family: Lora, Georgia, serif; font-size: clamp(30px, 6.5vw, 44px); line-height: 1.12; margin: 0 0 10px; }
+  h1 em { color: var(--sage); font-weight: 500; }
+  .lead { font-size: 17px; color: #2c3b36; max-width: 620px; margin: 0 0 18px; }
+  .cta { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 30px; }
+  .btn { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; font-weight: 600; font-size: 15px; padding: 11px 18px; border-radius: 999px; }
+  .btn.p { background: var(--sage); color: #fff; } .btn.s { background: #fff; color: var(--sage); border: 1px solid var(--line); }
+  .toc { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 26px; padding: 0; list-style: none; }
+  .toc a { display: block; text-decoration: none; font-size: 13.5px; color: var(--sage); background: var(--sage2); padding: 6px 12px; border-radius: 999px; }
+  .step { display: grid; grid-template-columns: 1fr 250px; gap: 28px; align-items: center; background: #fff; border-radius: 22px; padding: 26px 28px; margin: 0 0 16px;
+          box-shadow: 0 1px 2px rgba(16,40,34,.05), 0 6px 20px rgba(16,40,34,.06); scroll-margin-top: 12px; }
+  .step.flip { grid-template-columns: 250px 1fr; } .step.flip .shot { order: -1; }
+  .no { display: inline-grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: var(--sage); color: #fff; font-weight: 600; font-size: 14px; margin-bottom: 8px; }
+  h2 { font-family: Lora, Georgia, serif; font-size: 25px; line-height: 1.2; margin: 0 0 8px; }
+  p { margin: 6px 0; color: #2c3b36; }
+  ul.t { margin: 10px 0 0; padding: 0; list-style: none; }
+  ul.t li { position: relative; padding: 0 0 0 22px; margin: 7px 0; color: #2c3b36; }
+  ul.t li::before { content: ""; position: absolute; left: 4px; top: .62em; width: 8px; height: 8px; border-radius: 50%; background: var(--coral); }
+  .tip { background: var(--butter); border-radius: 14px; padding: 10px 14px; margin-top: 14px; font-size: 14.5px; }
+  .shot { margin: 0; }
+  .phone { border-radius: 34px; padding: 7px; background: #1d2622; box-shadow: 0 14px 34px rgba(16,40,34,.22); }
+  .phone img { display: block; width: 100%; border-radius: 28px; }
+  .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .pair .phone { border-radius: 24px; padding: 5px; } .pair .phone img { border-radius: 20px; }
+  .video { background: #fff; border-radius: 22px; padding: 22px; margin: 0 0 26px; display: grid; grid-template-columns: 220px 1fr; gap: 24px; align-items: center;
+           box-shadow: 0 1px 2px rgba(16,40,34,.05), 0 6px 20px rgba(16,40,34,.06); }
+  .video video { width: 100%; border-radius: 18px; background: #000; display: block; }
+  .faq { background: #fff; border-radius: 22px; padding: 8px 26px 14px; box-shadow: 0 1px 2px rgba(16,40,34,.05), 0 6px 20px rgba(16,40,34,.06); }
+  .faq details { border-top: 1px solid var(--line); padding: 12px 0; } .faq details:first-of-type { border-top: 0; }
+  .faq summary { cursor: pointer; font-weight: 600; }
+  a { color: #2a7363; overflow-wrap: anywhere; }
+  footer { color: var(--mut); font-size: 13px; text-align: center; padding: 0 16px 32px; }
+  @media (max-width: 680px) {
+    .step, .step.flip { grid-template-columns: 1fr; padding: 22px 20px; } .step.flip .shot { order: 0; }
+    .shot { max-width: 270px; margin: 6px auto 0; }
+    .video { grid-template-columns: 1fr; } .video video { max-width: 280px; margin: 0 auto; }
+  }
+</style>
+</head>
+<body>
+<header><div class="in">
+  <a class="brand" href="/"><img src="/serra-logo.png" alt=""><span><b>Diet on the World</b><small>Uzm. Dyt. Serra Gör · Uygulama</small></span></a>
+  <nav aria-label="Uygulama sayfaları"><a aria-current="page">Rehber</a><a href="/uygulama/gizlilik/">Gizlilik Politikası</a><a href="/uygulama/kvkk/">KVKK Aydınlatma Metni</a><a href="/uygulama/hesap-silme/">Hesap Silme</a><a href="/uygulama/destek/">Destek</a></nav>
+</div></header>
+<main class="in">
+  <h1>Uygulamayı <em>adım adım</em> tanı.</h1>
+  <p class="lead">Diet on the World, Serra Gör ile çalışan danışanlar için. Diyet listen, ölçümlerin, öğünlerin ve randevuların tek yerde. Bu sayfada ilk girişten itibaren her ekranı kısaca anlatıyoruz.</p>
+  <div class="cta">
+    <a class="btn p" href="https://apps.apple.com/app/id6842944981">App Store’dan indir</a>
+    <a class="btn s" href="/uygulama/destek/">Sorun mu var? Destek</a>
+  </div>
+
+  <div class="video" id="video">
+    <video src="rehber.mp4" poster="img/video-kapak.jpg" controls playsinline preload="none"></video>
+    <div>
+      <h2>Yarım dakikada uygulama</h2>
+      <p>Girişten ölçüm grafiğine kadar kısa bir tur. Görüntülerdeki kişi ve değerler örnektir.</p>
+    </div>
+  </div>
+
+  <ul class="toc" aria-label="İçindekiler">
+    <li><a href="#giris">1. Giriş</a></li><li><a href="#tanisma">2. Onay ve tanışma</a></li><li><a href="#ana-sayfa">3. Ana sayfa</a></li>
+    <li><a href="#ogunler">4. Öğünler</a></li><li><a href="#listeler">5. Listelerim</a></li><li><a href="#olcumler">6. Ölçümlerim</a></li>
+    <li><a href="#profil">7. Profil</a></li><li><a href="#sorular">Sık sorulanlar</a></li>
+  </ul>
+
+  <section class="step" id="giris">
+    <div>
+      <span class="no">1</span>
+      <h2>İndir ve giriş yap</h2>
+      <p>Uygulama şimdilik iPhone için App Store’da. Şifre yok: e-posta adresini yaz, sana gelen 8 haneli kodu gir. İstersen Apple ya da Google hesabınla da devam edebilirsin.</p>
+      <ul class="t">
+        <li><b>Diyetisyenine verdiğin e-postayla</b> girersen hesabın kaydına kendiliğinden bağlanır.</li>
+        <li>Farklı bir adresle girdiysen sana WhatsApp’tan gönderilen <b>davet kodunu</b> yaz.</li>
+        <li>Yeni danışansan aynı ekrandan <b>başvuru</b> yapabilirsin; Serra Gör başvurunu görür ve seninle iletişime geçer.</li>
+      </ul>
+      <p class="tip">Kod gelmediyse e-postanın gereksiz (spam) klasörüne bak. Bir dakika sonra yeni kod isteyebilirsin.</p>
+    </div>
+    <figure class="shot pair">
+      <div class="phone"><img src="img/giris.jpg" alt="Giriş ekranı: e-posta adresi ve Giriş kodu gönder düğmesi" loading="lazy"></div>
+      <div class="phone"><img src="img/kod.jpg" alt="Kodu gir ekranı" loading="lazy"></div>
+    </figure>
+  </section>
+
+  <section class="step flip" id="tanisma">
+    <div>
+      <span class="no">2</span>
+      <h2>Onay ver, kendini tanıt</h2>
+      <p>İlk girişte KVKK aydınlatma metnini okuyup sağlık verilerin için onay verirsin. Sonra “Seni tanıyalım” formu açılır: doğum tarihi, sağlık durumu, beslenme ve yaşam alışkanlıkları gibi birkaç kısa adım.</p>
+      <ul class="t">
+        <li>Yanıtların her adımda kaydedilir. İstediğin an ara verip sonra kaldığın yerden devam edebilirsin.</li>
+        <li>Form, diyetisyeninin programı sana göre hazırlaması için. Daha sonra Profil’den güncelleyebilirsin.</li>
+      </ul>
+    </div>
+    <figure class="shot"><div class="phone"><img src="img/tanisma.jpg" alt="Seni tanıyalım formunun ilk adımı" loading="lazy"></div></figure>
+  </section>
+
+  <section class="step" id="ana-sayfa">
+    <div>
+      <span class="no">3</span>
+      <h2>Ana sayfa: günün özeti</h2>
+      <p>Uygulamayı her açtığında ilk burayı görürsün.</p>
+      <ul class="t">
+        <li><b>Güncel kilo</b>: başlangıçtan bu yana değişim ve hedefe ne kadar yaklaştığın.</li>
+        <li><b>Sonraki görüşme</b>: gün, saat ve kaçıncı seans olduğu.</li>
+        <li><b>Bugünkü öğünler</b>: bugün kaç öğünü işaretlediğin. Dokununca öğünler açılır.</li>
+        <li><b>Yağ oranı ve kas kütlesi</b>: son ölçümün, bir öncekine göre farkıyla.</li>
+        <li>En altta <b>güncel diyet listen</b>; dokununca açılır.</li>
+      </ul>
+    </div>
+    <figure class="shot"><div class="phone"><img src="img/ana-sayfa.jpg" alt="Ana sayfa: güncel kilo, sonraki görüşme, bugünkü öğünler" loading="lazy"></div></figure>
+  </section>
+
+  <section class="step flip" id="ogunler">
+    <div>
+      <span class="no">4</span>
+      <h2>Öğünlerini işaretle</h2>
+      <p>Listen yayınlanınca öğünlerin saatleriyle burada sıralanır. Yediğin seçeneğe dokunup işaretle.</p>
+      <ul class="t">
+        <li>Her seçeneğin altında bu hafta onu kaç kez yiyebileceğin yazar (ör. “Bu hafta 0/3”).</li>
+        <li>İstersen Profil’den <b>öğün hatırlatmalarını</b> açabilirsin; telefonun öğün saatinde hatırlatır.</li>
+      </ul>
+    </div>
+    <figure class="shot"><div class="phone"><img src="img/ogunler.jpg" alt="Bugünkü öğünler: kahvaltı ve ara öğün seçenekleri" loading="lazy"></div></figure>
+  </section>
+
+  <section class="step" id="listeler">
+    <div>
+      <span class="no">5</span>
+      <h2>Listelerim</h2>
+      <p>Diyetisyeninin sana yüklediği tüm diyet listeleri. En yenisi en üstte durur.</p>
+      <ul class="t">
+        <li>Listeye dokununca açılır; oradan telefonuna kaydedebilir ya da paylaşabilirsin.</li>
+        <li>Yeni liste yayınlandığında bildirim gelir.</li>
+      </ul>
+    </div>
+    <figure class="shot"><div class="phone"><img src="img/listelerim.jpg" alt="Listelerim ekranı" loading="lazy"></div></figure>
+  </section>
+
+  <section class="step flip" id="olcumler">
+    <div>
+      <span class="no">6</span>
+      <h2>Ölçümlerim</h2>
+      <p>Seanslarda yapılan vücut analizlerinin hepsi burada.</p>
+      <ul class="t">
+        <li><b>Gelişim</b> grafiği ilk ölçümüne göre değişimi yüzde olarak gösterir. Kilo, yağ, kas, bel gibi değerlerden en fazla üçünü birlikte seçebilirsin.</li>
+        <li>Aşağıda <b>tüm ölçümlerin</b> tarih sırasıyla durur; birine dokununca o günün bütün değerleri açılır.</li>
+        <li>Değerlerin ne anlama geldiğini ve hangi kaynaklara dayandığını “Değerler ve kaynaklar” bölümünde bulursun.</li>
+      </ul>
+      <p class="tip">Uygulamadaki bilgiler genel bilgilendirme amaçlıdır; tanı ve tedavi için doktoruna danış.</p>
+    </div>
+    <figure class="shot"><div class="phone"><img src="img/olcumlerim.jpg" alt="Ölçümlerim: gelişim grafiği ve tüm ölçümler" loading="lazy"></div></figure>
+  </section>
+
+  <section class="step" id="profil">
+    <div>
+      <span class="no">7</span>
+      <h2>Profil</h2>
+      <ul class="t">
+        <li><b>Bilgilerim</b>: yaş, boy, hedef gibi bilgiler (diyetisyenin günceller). Telefon numaranı buradan ekleyebilirsin.</li>
+        <li><b>Sağlık bilgilerim</b>: tanışma formundaki yanıtların. “Formu güncelle” ile değiştir, “Tahlil ekle” ile kan tahlili yükle.</li>
+        <li><b>Randevularım</b> ve <b>Paketim</b>: geçmiş ve gelecek seansların, paketinde kaç seans kaldığı.</li>
+        <li><b>Bildirimler</b>: randevu hatırlatmaları, yeni liste, paket ve ödeme, öğün hatırlatmaları; her birini ayrı açıp kapatabilirsin.</li>
+        <li><b>Görünüm</b>: açık, koyu ya da telefonuna göre otomatik.</li>
+        <li><b>Gizlilik</b>: aydınlatma metni, kaynaklar ve hesabını silme.</li>
+      </ul>
+    </div>
+    <figure class="shot"><div class="phone"><img src="img/profil.jpg" alt="Profil: bilgilerim ve sağlık bilgilerim" loading="lazy"></div></figure>
+  </section>
+
+  <h2 id="sorular" style="margin:34px 0 12px">Sık sorulanlar</h2>
+  <div class="faq">
+    <details><summary>Giriş yaptım ama verilerim görünmüyor.</summary><p>Hesabın danışan kaydına henüz bağlanmamış. Diyetisyenine verdiğin e-postayla giriş yaptığından emin ol ya da sana gönderilen davet kodunu gir.</p></details>
+    <details><summary>Diyet listem görünmüyor.</summary><p>Liste, diyetisyenin yayınladıktan sonra görünür. Ekranı aşağı çekerek yenileyebilirsin.</p></details>
+    <details><summary>Ölçüm değerlerimi kendim girebilir miyim?</summary><p>Hayır. Ölçümler seanslarda Tanita cihazıyla yapılır ve diyetisyenin tarafından eklenir; böylece hep aynı yöntemle karşılaştırılır.</p></details>
+    <details><summary>Verilerimi kim görüyor?</summary><p>Yalnızca sen ve diyetisyenin. Ayrıntılar <a href="/uygulama/gizlilik/">gizlilik politikasında</a>. Hesabını istediğin an Profil’den silebilirsin.</p></details>
+    <details><summary>Başka sorum var.</summary><p><a href="/uygulama/destek/">Destek sayfasındaki</a> e-posta ya da WhatsApp hattından yazabilirsin.</p></details>
+  </div>
+</main>
+<footer>© Dyt. Serra Gör · <a href="/">dytserragor.com</a></footer>
+</body>
+</html>
