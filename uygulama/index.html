@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Diet on the World uygulaması | Tarifler, etiket okuyucu ve beslenme bilgisi</title>
+<meta name="description" content="Besin değeri hesaplanmış tarifler, paket etiketini yorumlayan etiket okuyucu, kaynaklı yazılar ve her gün kısa bir beslenme bilgisi. iPhone için ücretsiz.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://www.dytserragor.com/uygulama/">
+<meta name="apple-itunes-app" content="app-id=6842944981">
+<meta property="og:title" content="Diet on the World uygulaması">
+<meta property="og:description" content="Tarifler, etiket okuyucu ve her gün kısa bir beslenme bilgisi. iPhone için ücretsiz.">
+<meta property="og:image" content="https://www.dytserragor.com/uygulama/img/kesfet.webp">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,600;1,500&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root { --sage: #24594f; --sage-d: #1a4139; --sage2: #e3f0ea; --ink: #11201b; --mut: #5f6f69; --line: #e1e9e4; --bg: #f1f5f2; --coral: #d1543a; --butter: #f4e6bf; --cream: #fbf8f1; }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.65 Poppins, system-ui, sans-serif; }
+  img { max-width: 100%; }
+  a { color: #2a7363; }
+  .in { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+
+  /* Üst bant */
+  .top { background: var(--sage); color: #fff; }
+  .top .in { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 16px; padding-bottom: 16px; }
+  .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: #fff; }
+  .brand img { width: 44px; height: 44px; border-radius: 12px; background: #fff; padding: 3px; }
+  .brand b { display: block; font-size: 16px; line-height: 1.2; } .brand small { opacity: .8; font-size: 12.5px; }
+  .top nav { display: flex; gap: 6px; flex-wrap: wrap; }
+  .top nav a { color: #fff; text-decoration: none; font-size: 13.5px; padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,.12); }
+
+  /* Giriş */
+  .hero { background: var(--sage); color: #fff; padding: 30px 0 40px; overflow: hidden; border-radius: 0 0 36px 36px; }
+  .hero .in { display: grid; grid-template-columns: 1.05fr .95fr; gap: 36px; align-items: center; }
+  .eyebrow { display: inline-block; font-size: 12.5px; letter-spacing: .12em; text-transform: uppercase; font-weight: 600; background: rgba(255,255,255,.14); padding: 5px 12px; border-radius: 999px; }
+  h1 { font-family: Lora, Georgia, serif; font-size: clamp(34px, 5.6vw, 56px); line-height: 1.07; margin: 16px 0 14px; letter-spacing: -.01em; }
+  h1 em { color: var(--butter); font-weight: 500; }
+  .hero p.lead { font-size: 18px; opacity: .92; margin: 0 0 24px; max-width: 520px; }
+  .get { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+  .badge img { display: block; height: 56px; width: auto; }
+  .qr { display: flex; align-items: center; gap: 10px; background: #fff; color: var(--ink); border-radius: 16px; padding: 8px 14px 8px 8px; }
+  .qr img { width: 74px; height: 74px; display: block; }
+  .qr span { font-size: 13px; line-height: 1.35; max-width: 120px; }
+  .note { font-size: 13.5px; opacity: .85; margin-top: 14px; }
+  .phones { position: relative; height: 560px; }
+  .phone { position: absolute; border-radius: 26px; overflow: hidden; box-shadow: 0 24px 60px rgba(10,30,25,.35); }
+  .phone img { display: block; width: 100%; }
+  .phone.a { width: 255px; left: 50%; transform: translateX(-62%) rotate(-4deg); top: 8px; z-index: 2; }
+  .phone.b { width: 225px; left: 50%; transform: translateX(8%) rotate(5deg); top: 58px; z-index: 1; }
+  .hero .phone { border: 1px solid rgba(255,255,255,.18); }
+
+  /* Bölümler */
+  main > section { margin-top: 64px; }
+  main > section:first-child { margin-top: 48px; }
+  h2 { font-family: Lora, Georgia, serif; font-size: clamp(27px, 3.6vw, 38px); line-height: 1.15; margin: 0 0 10px; }
+  .sub { color: #2c3b36; font-size: 17px; max-width: 640px; margin: 0 0 28px; }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .card { background: #fff; border-radius: 22px; padding: 22px 22px 20px; box-shadow: 0 1px 2px rgba(16,40,34,.05), 0 6px 20px rgba(16,40,34,.06); }
+  .card .ic { width: 44px; height: 44px; border-radius: 14px; display: grid; place-items: center; margin-bottom: 12px; }
+  .card h3 { font-size: 17.5px; margin: 0 0 6px; }
+  .card p { margin: 0; color: #2c3b36; font-size: 15px; }
+  .mint { background: var(--sage2); } .butter { background: var(--butter); } .coral { background: #f7dcd3; }
+
+  /* Öne çıkan: etiket okuyucu */
+  .feature { display: grid; grid-template-columns: 300px 1fr; gap: 44px; align-items: center; background: var(--cream); border-radius: 30px; padding: 36px 44px; }
+  .feature.flip { grid-template-columns: 1fr 300px; } .feature.flip .shot { order: 2; }
+  .feature .shot .phone { position: static; transform: none; width: 100%; max-width: 280px; margin: 0 auto; }
+  .k { display: inline-block; font-size: 12.5px; letter-spacing: .12em; text-transform: uppercase; font-weight: 600; color: var(--coral); margin-bottom: 6px; }
+  ul.t { margin: 14px 0 0; padding: 0; list-style: none; }
+  ul.t li { position: relative; padding: 0 0 0 24px; margin: 9px 0; color: #2c3b36; }
+  ul.t li::before { content: ""; position: absolute; left: 4px; top: .6em; width: 9px; height: 9px; border-radius: 50%; background: var(--sage); }
+
+  /* Ekran şeridi */
+  .strip { display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 6px 4px 22px; }
+  .strip figure { flex: 0 0 200px; margin: 0; scroll-snap-align: start; }
+  .strip .phone { position: static; transform: none; border-radius: 20px; box-shadow: 0 12px 28px rgba(16,40,34,.18); }
+  .strip figcaption { font-size: 13.5px; color: var(--mut); text-align: center; margin-top: 10px; }
+
+  /* Danışanlar */
+  .clients { background: var(--sage); color: #fff; border-radius: 30px; padding: 36px 44px; display: grid; grid-template-columns: 1fr 280px; gap: 40px; align-items: center; }
+  .clients h2 { color: #fff; } .clients p, .clients ul.t li { color: rgba(255,255,255,.92); }
+  .clients ul.t li::before { background: var(--butter); }
+  .clients .phone { position: static; transform: none; max-width: 260px; margin: 0 auto; }
+  .clients a { color: var(--butter); }
+
+  /* İndir */
+  .download { text-align: center; background: #fff; border-radius: 30px; padding: 40px 24px; box-shadow: 0 1px 2px rgba(16,40,34,.05), 0 6px 20px rgba(16,40,34,.06); }
+  .download .get { justify-content: center; }
+  .download .qr { border: 1px solid var(--line); }
+  .android { display: inline-block; margin-top: 16px; font-size: 14px; color: var(--mut); background: var(--bg); border-radius: 999px; padding: 6px 14px; }
+
+  .faq { background: #fff; border-radius: 22px; padding: 6px 26px 12px; box-shadow: 0 1px 2px rgba(16,40,34,.05), 0 6px 20px rgba(16,40,34,.06); }
+  .faq details { border-top: 1px solid var(--line); padding: 14px 0; } .faq details:first-of-type { border-top: 0; }
+  .faq summary { cursor: pointer; font-weight: 600; }
+  .faq p { margin: 8px 0 0; color: #2c3b36; }
+
+  footer { color: var(--mut); font-size: 13px; padding: 48px 0 36px; text-align: center; }
+  footer nav { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin-bottom: 12px; }
+  footer nav a { color: var(--sage); text-decoration: none; font-weight: 600; }
+  .disc { max-width: 640px; margin: 0 auto 8px; }
+
+  @media (max-width: 860px) {
+    .hero { padding-bottom: 10px; }
+    .hero .in { grid-template-columns: 1fr; gap: 6px; }
+    .phones { height: 430px; }
+    .phone.a { width: 205px; } .phone.b { width: 180px; top: 44px; }
+    .grid { grid-template-columns: 1fr 1fr; }
+    .feature, .feature.flip, .clients { grid-template-columns: 1fr; padding: 28px 22px; gap: 22px; }
+    .feature.flip .shot { order: 0; }
+    .feature .shot .phone, .clients .phone { max-width: 230px; }
+    .top nav { display: none; }
+  }
+  @media (max-width: 520px) { .grid { grid-template-columns: 1fr; } .qr { display: none; } }
+</style>
+</head>
+<body>
+
+<div class="top"><div class="in">
+  <a class="brand" href="/"><img src="/serra-logo.png" alt=""><span><b>Diet on the World</b><small>Uygulama</small></span></a>
+  <nav aria-label="Uygulama sayfaları"><a href="/uygulama/rehber/">Danışan rehberi</a><a href="/uygulama/destek/">Destek</a></nav>
+</div></div>
+
+<header class="hero">
+  <div class="in">
+    <div>
+      <span class="eyebrow">iPhone için ücretsiz</span>
+      <h1>Ne yediğini <em>bil</em>, sağlıklı yemeyi kolaylaştır.</h1>
+      <p class="lead">Besin değeri hesaplanmış tarifler, paket etiketini senin yerine yorumlayan etiket okuyucu, kaynaklı yazılar ve her gün kısa bir beslenme bilgisi. Üye olmadan kullanabilirsin.</p>
+      <div class="get">
+        <a class="badge" href="https://apps.apple.com/tr/app/id6842944981" aria-label="Diet on the World'ü App Store'dan indirin">
+          <img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/tr-tr" alt="App Store'dan İndirin">
+        </a>
+        <div class="qr"><img src="img/app-store-qr.svg" alt="App Store bağlantısının QR kodu"><span>Bilgisayardaysan telefonunla okut</span></div>
+      </div>
+      <p class="note">Android sürümü hazırlanıyor.</p>
+    </div>
+    <div class="phones" aria-hidden="true">
+      <div class="phone a"><img src="img/kesfet.webp" alt=""></div>
+      <div class="phone b"><img src="img/etiket.webp" alt=""></div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="in" id="neler-var">
+    <h2>Uygulamada neler var?</h2>
+    <p class="sub">Keşfet bölümü herkese açık; hesap açmadan tariflere, yazılara ve araçlara bakabilirsin.</p>
+    <div class="grid">
+      <div class="card"><div class="ic butter"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#11201b" stroke-width="2" stroke-linecap="round"><path d="M4 7V5a1 1 0 0 1 1-1h2M17 4h2a1 1 0 0 1 1 1v2M20 17v2a1 1 0 0 1-1 1h-2M7 20H5a1 1 0 0 1-1-1v-2M8 9v6M11 9v6M14 9v6M17 9v6"/></svg></div>
+        <h3>Etiket okuyucu</h3><p>Barkodu ya da paketin arkasını okut; ürünün genel sonucunu, şeker, tuz ve yağ düzeyini ve içindekilerdeki katkı maddelerini nedenleriyle gör.</p></div>
+      <div class="card"><div class="ic mint"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#11201b" stroke-width="2" stroke-linecap="round"><path d="M4 11h16a8 8 0 0 1-16 0ZM12 3v4M8 5v2M16 5v2"/></svg></div>
+        <h3>Fotoğraflı tarifler</h3><p>Her tarifin porsiyon başı besin değeri var. Kişi sayısını değiştir, malzemeler yeniden hesaplansın; pişirirken adımlar büyük yazıyla gelsin.</p></div>
+      <div class="card"><div class="ic coral"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#11201b" stroke-width="2" stroke-linecap="round"><path d="M5 4h10l4 4v12H5zM9 12h6M9 16h6M9 8h3"/></svg></div>
+        <h3>Kaynaklı yazılar</h3><p>Bağırsak sağlığından D vitaminine, merak edilen konular kısa ve anlaşılır; her yazının kaynakları altında.</p></div>
+      <div class="card"><div class="ic mint"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#11201b" stroke-width="2" stroke-linecap="round"><path d="M12 3c3 4 6 7 6 11a6 6 0 0 1-12 0c0-4 3-7 6-11Z"/></svg></div>
+        <h3>Hesaplama araçları</h3><p>Günlük su ihtiyacı, vücut kitle indeksi, bel-boy oranı ve günlük enerji harcaması; her birinin sınırları ve kaynağıyla.</p></div>
+      <div class="card"><div class="ic butter"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#11201b" stroke-width="2" stroke-linecap="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.6.6 1 1.4 1 2.5h6c0-1.1.4-1.9 1-2.5A6 6 0 0 0 12 3Z"/></svg></div>
+        <h3>Günün bilgisi</h3><p>Her gün tek cümlelik, kaynağı belli bir beslenme bilgisi. İstersen sabah hatırlatma olarak da gelir.</p></div>
+      <div class="card"><div class="ic coral"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#11201b" stroke-width="2" stroke-linecap="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg></div>
+        <h3>Kaydet, sonra bak</h3><p>Beğendiğin tarifleri ve yazıları kaydet; ilgi alanlarını seç, ana sayfa sana göre şekillensin.</p></div>
+    </div>
+  </section>
+
+  <section class="in" id="etiket">
+    <div class="feature">
+      <div class="shot"><div class="phone"><img src="img/etiket.webp" alt="Etiket okuyucu ekranı" loading="lazy"></div></div>
+      <div>
+        <span class="k">Markette</span>
+        <h2>Paketin önü reklam, arkası bilgi.</h2>
+        <p class="sub" style="margin-bottom:0">"Doğal", "fit", "şekersiz" yazısına değil, etikete bak. Etiket okuyucu değerleri senin yerine yorumlar.</p>
+        <ul class="t">
+          <li>Barkodu okut ya da paketin arkasının fotoğrafını çek; değerler ve içindekiler otomatik okunur.</li>
+          <li>Genel sonuç Birleşik Krallık'ın resmî besin profili modeliyle, şeker, tuz ve yağ düzeyi trafik ışığı etiket sınırlarıyla hesaplanır; kaynaklar ekranda yazar.</li><li>İçindekilerdeki katkı maddeleri, eklenmiş şeker adları ve alerjenler ayrıca listelenir.</li>
+          <li>Değerler birbirini tutmuyorsa (ör. doymuş yağ toplam yağdan fazlaysa) uygulama seni uyarır, düzeltebilirsin.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="in" id="tarifler">
+    <div class="feature flip">
+      <div class="shot"><div class="phone"><img src="img/tarif-besin.webp" alt="Tarif ve besin değeri ekranı" loading="lazy"></div></div>
+      <div>
+        <span class="k">Mutfakta</span>
+        <h2>Tarif ne kadar besleyici, baştan bil.</h2>
+        <p class="sub" style="margin-bottom:0">Tariflerin besin değeri, malzemelerin tek tek gramından hesaplanır.</p>
+        <ul class="t">
+          <li>Porsiyon başı enerji, protein, lif, şeker ve tuz.</li>
+          <li>Malzemeleri işaretleyerek alışveriş yap, kişi sayısına göre ölçüleri değiştir.</li>
+          <li>Pişirme modunda ekran kapanmaz, adımlar tek tek ve büyük yazıyla gelir.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="ekranlar">
+    <div class="in">
+      <h2>Ekranlardan bir tur</h2>
+      <p class="sub">Görüntülerdeki kişi ve değerler örnektir.</p>
+    </div>
+    <div class="in strip" tabindex="0" aria-label="Uygulama ekranları">
+      <figure><div class="phone"><img src="img/kesfet.webp" alt="" loading="lazy"></div><figcaption>Keşfet</figcaption></figure>
+      <figure><div class="phone"><img src="img/tarifler.webp" alt="" loading="lazy"></div><figcaption>Tarifler</figcaption></figure>
+      <figure><div class="phone"><img src="img/pisirme.webp" alt="" loading="lazy"></div><figcaption>Pişirme modu</figcaption></figure>
+      <figure><div class="phone"><img src="img/etiket.webp" alt="" loading="lazy"></div><figcaption>Etiket okuyucu</figcaption></figure>
+      <figure><div class="phone"><img src="img/yazi.webp" alt="" loading="lazy"></div><figcaption>Yazılar</figcaption></figure>
+      <figure><div class="phone"><img src="img/olcumler.webp" alt="" loading="lazy"></div><figcaption>Ölçümler (danışanlar)</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="in" id="danisanlar">
+    <div class="clients">
+      <div>
+        <span class="k" style="color:var(--butter)">Danışanlar için</span>
+        <h2>Diyetisyeninle çalışıyorsan her şey tek yerde.</h2>
+        <ul class="t">
+          <li>Diyet listen ve öğünlerin; yediğini tek dokunuşla işaretle.</li>
+          <li>Ölçümlerin grafikte; bir noktaya dokun, o günkü değeri gör.</li>
+          <li>Randevuların ve hatırlatmalar.</li>
+        </ul>
+        <p style="margin-top:16px">Bu bölüm, diyetisyenin seni uygulamaya eklemesiyle açılır. Adım adım anlatım için <a href="/uygulama/rehber/">danışan rehberine</a> bakabilirsin.</p>
+      </div>
+      <div class="phone"><img src="img/danisan.webp" alt="Danışan ana sayfası" loading="lazy"></div>
+    </div>
+  </section>
+
+  <section class="in" id="indir">
+    <div class="download">
+      <h2>Hemen dene</h2>
+      <p class="sub" style="margin:0 auto 22px">Ücretsiz; reklam yok, üyelik istemez.</p>
+      <div class="get">
+        <a class="badge" href="https://apps.apple.com/tr/app/id6842944981" aria-label="Diet on the World'ü App Store'dan indirin">
+          <img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/tr-tr" alt="App Store'dan İndirin">
+        </a>
+        <div class="qr"><img src="img/app-store-qr.svg" alt="App Store bağlantısının QR kodu"><span>Telefonunun kamerasıyla okut</span></div>
+      </div>
+      <span class="android">Android sürümü hazırlanıyor</span>
+    </div>
+  </section>
+
+  <section class="in" id="sorular">
+    <h2>Sık sorulanlar</h2>
+    <div class="faq">
+      <details><summary>Uygulama ücretli mi?</summary><p>Hayır. Keşfet bölümü, etiket okuyucu ve araçlar ücretsizdir; uygulamada reklam yoktur.</p></details>
+      <details><summary>Hesap açmam gerekiyor mu?</summary><p>Hayır. Tariflere, yazılara ve araçlara hesap açmadan bakabilirsin. Kaydettiklerin ve ilgi alanların yalnızca telefonunda tutulur.</p></details>
+      <details><summary>Android'de var mı?</summary><p>Şimdilik yalnızca iPhone ve iPad için App Store'da. Android sürümü hazırlanıyor.</p></details>
+      <details><summary>Etiket okuyucu fotoğraflarımı bir yere gönderiyor mu?</summary><p>Etiket fotoğrafı telefonunda okunur. Barkodu okuttuğunda ürün bilgisi Open Food Facts'ten sorulur; bu sorguda yalnızca barkod numarası gider. Ayrıntılar <a href="/uygulama/gizlilik/">gizlilik politikasında</a>.</p></details>
+      <details><summary>Uygulamadaki bilgiler tedavi yerine geçer mi?</summary><p>Hayır. Uygulamadaki bilgiler genel bilgilendirme içindir; tanı, tedavi ya da kişiye özel beslenme planı yerine geçmez. Hastalığın, alerjin ya da gebeliğin varsa hekimine veya diyetisyenine danış.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="in">
+    <nav aria-label="Uygulama bağlantıları"><a href="/uygulama/rehber/">Danışan rehberi</a><a href="/uygulama/destek/">Destek</a><a href="/uygulama/gizlilik/">Gizlilik Politikası</a><a href="/uygulama/kvkk/">KVKK Aydınlatma Metni</a><a href="/uygulama/hesap-silme/">Hesap Silme</a></nav>
+    <p class="disc">Uygulamadaki bilgiler genel bilgilendirme amaçlıdır ve sağlık profesyonelinin değerlendirmesinin yerine geçmez.</p>
+    <p>Apple, Apple logosu, iPhone ve App Store, Apple Inc.'in ABD ve diğer ülkelerde tescilli ticari markalarıdır.</p>
+  </div>
+</footer>
+</body>
+</html>
