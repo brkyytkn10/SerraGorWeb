@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Claude bağlantısı | Diet on the World</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="stylesheet" href="claude.css">
+</head>
+<body>
+<main>
+  <img src="/serra-logo.png" alt="Diet on the World, Serra Gör" width="72" height="72">
+  <h1>Claude bağlantısı</h1>
+  <p id="error" role="alert" hidden></p>
+
+  <section id="step-none" hidden>
+    <p>Bu sayfa, diyetisyenin Claude hesabını uygulamaya bağlaması içindir. Claude'da <b>Ayarlar → Bağlayıcılar</b> bölümünden "Bağlan" deyince kendiliğinden açılır.</p>
+  </section>
+
+  <form id="step-email" hidden>
+    <p>Uygulamaya girdiğin diyetisyen hesabının e-postasını yaz. Sana bir giriş kodu göndereceğiz.</p>
+    <label for="email">E-posta</label>
+    <input id="email" type="email" autocomplete="email" required>
+    <button type="submit">Kod gönder</button>
+  </form>
+
+  <form id="step-code" hidden>
+    <p><b id="sent-to"></b> adresine gelen kodu yaz.</p>
+    <label for="code">Giriş kodu</label>
+    <input id="code" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9 ]{6,12}" required>
+    <button type="submit">Devam</button>
+    <button type="button" class="plain" id="again">Başka e-posta kullan</button>
+  </form>
+
+  <section id="step-consent" hidden>
+    <p><b id="client"></b> uygulamada yapay zekâ izni vermiş danışanların bilgilerine senin adına erişmek istiyor.</p>
+    <h2>Yapabilecekleri</h2>
+    <ul>
+      <li>Anamnez, tahlil değerleri, ölçüm, seans, not ve diyet listelerini okumak</li>
+      <li>Taslak diyet listesi kaydetmek</li>
+    </ul>
+    <h2>Yapamayacakları</h2>
+    <ul>
+      <li>İzin vermemiş danışanları görmek</li>
+      <li>Liste yayınlamak, kayıt silmek</li>
+      <li>Ölçüm ya da tahlil değiştirmek, tahlil dosyalarını açmak</li>
+      <li>Telefon, e-posta ve ödeme bilgilerini görmek</li>
+    </ul>
+    <button type="button" id="approve">İzin ver</button>
+    <button type="button" class="plain" id="deny">Vazgeç</button>
+  </section>
+
+  <p id="step-busy" role="status">Yükleniyor…</p>
+</main>
+<script src="supabase-2.119.2.js"></script>
+<script src="claude.js"></script>
+</body>
+</html>

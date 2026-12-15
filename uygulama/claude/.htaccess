@@ -1,0 +1,7 @@
+# Giriş ve izin sayfası: başka sitede çerçeve içinde açılamaz, yalnızca kendi dosyalarını ve Supabase'i kullanır
+<IfModule mod_headers.c>
+Header always set X-Frame-Options "DENY"
+Header always set Content-Security-Policy "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src https://rphknxwhrmjxjtvwfkrr.supabase.co; form-action 'self'; base-uri 'none'; frame-ancestors 'none'"
+Header always set Referrer-Policy "no-referrer"
+Header always set Cache-Control "no-cache"
+</IfModule>
